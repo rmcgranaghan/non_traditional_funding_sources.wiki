@@ -23,7 +23,7 @@ This page contains lists of non-traditional funding resources and opportunities.
         - [Crowd.Science](https://crowd.science/)
 - [Thinkable - Host and participate in research problem solving challenges](https://www.thinkable.org/)
 - Funding from industry: 
-    - [Google AI](hhttps://ai.google/research/outreach/)
+    - [Google AI](https://ai.google/research/outreach/)
     - [Amazon Web Services Programs for Research and Education](https://aws.amazon.com/grants/)
     - [IBM University Awards](https://www.research.ibm.com/university/awards/index.shtml)
     - [Microsoft Research Academic Programs](https://www.microsoft.com/en-us/research/academic-programs/)
