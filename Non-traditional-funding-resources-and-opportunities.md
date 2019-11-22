@@ -11,6 +11,7 @@ This page contains lists of non-traditional funding resources and opportunities.
     - [Alfred P. Sloan Foundation](https://sloan.org/) - Research and education related to science, technology, engineering, mathematics, and economics
     - [The Welcome Trust](https://wellcome.ac.uk/) -  Science, culture and society, innovations, strategy
 - [Research Corporation for Science Advancement](http://rescorp.org/)
+- [Nesta](https://www.nesta.org.uk/project/collective-intelligence-grants/call-ideas/) - Independent charity that funds innovative projects. 
 - Programs that bridge disciplines:
     - NSF's [Big Ideas](https://www.nsf.gov/news/special_reports/big_ideas/)
     - NSF's [Cyberinfrastructure for Sustained Scientific Innovation](https://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf19548&org=NSF)
