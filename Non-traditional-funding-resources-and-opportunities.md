@@ -11,6 +11,8 @@ This page contains lists of non-traditional funding resources and opportunities.
     - [Alfred P. Sloan Foundation](https://sloan.org/) - Research and education related to science, technology, engineering, mathematics, and economics
     - [The Wellcome Trust](https://wellcome.ac.uk/) -  Science, culture and society, innovations, strategy
     - [The Kavli Foundation](https://www.kavlifoundation.org/) - astrophysics, nanoscience, neuroscience and theoretical physics
+    - [MacArthur Foundation](https://www.macfound.org/) - projects to build a more just, verdant, and peaceful world
+    - [W.M. Keck Foundation](http://www.wmkeck.org/?view=featured) - science, engineering and medical research
 - [Research Corporation for Science Advancement](http://rescorp.org/)
 - [Nesta](https://www.nesta.org.uk/project/collective-intelligence-grants/call-ideas/) - Independent charity that funds innovative projects. 
 - Programs that bridge disciplines:
